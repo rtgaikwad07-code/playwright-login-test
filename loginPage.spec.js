@@ -6,5 +6,7 @@ test("login", async ({page}) =>
   await page.locator("#username").fill("rahulshettyacademy");
   await page.locator("#password").fill("Learning@830$3mK2");
   await page.locator("#signInBtn").click();
+  await expect(page).toHaveURL("https://rahulshettyacademy.com/angularpractice/shop");
+  
 }
 );
